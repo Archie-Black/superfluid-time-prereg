@@ -1,0 +1,4 @@
+noncollinear crosscheck grid72 -2.6 multistart -2.5999999999999988 multistart<=grid True exact -1.5-0.7-0.4= -2.6
+analog on it -2.6000000000000005
+noncollinear optima among 40 XY instances: 31
+stress N=12 frustrated: analog best5 median ratio 1.0000000000001545 succ 1.0 | GD single median 0.9999999999427465 succ 0.85

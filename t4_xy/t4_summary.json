@@ -1,0 +1,109 @@
+{
+ "xy:analog_runs": {
+  "median_ratio_best5": 1.0000000000000044,
+  "median_ci95": [
+   1.0000000000000033,
+   1.0000000000000067
+  ],
+  "min_ratio": 0.9999999986881553,
+  "success_best5": 1.0,
+  "success_best5_wilson95": [
+   0.9123754607496077,
+   1.0
+  ],
+  "success_single_run": 0.995,
+  "single_wilson95": [
+   0.9722256001302286,
+   0.999116854010634
+  ],
+  "n_instances": 40
+ },
+ "xy:analog_U0.5_runs": {
+  "median_ratio_best5": 1.000000000000004,
+  "median_ci95": [
+   1.0000000000000029,
+   1.0000000000000064
+  ],
+  "min_ratio": 0.9834750206541247,
+  "success_best5": 0.975,
+  "success_best5_wilson95": [
+   0.8711834051199223,
+   0.9955732825922052
+  ],
+  "success_single_run": 0.975,
+  "single_wilson95": [
+   0.9428208558483829,
+   0.9892754385292123
+  ],
+  "n_instances": 40
+ },
+ "xy:gd_runs": {
+  "median_ratio_best5": 0.9999999999978141,
+  "median_ci95": [
+   0.9999999999967293,
+   0.9999999999994558
+  ],
+  "min_ratio": 0.9999999999339956,
+  "success_best5": 1.0,
+  "success_best5_wilson95": [
+   0.9123754607496077,
+   1.0
+  ],
+  "success_single_run": 0.965,
+  "single_wilson95": [
+   0.9295285391333187,
+   0.9829446753626429
+  ],
+  "n_instances": 40
+ },
+ "ising:analog_runs": {
+  "median_ratio_best5": 1.0,
+  "median_ci95": [
+   1.0,
+   1.0
+  ],
+  "min_ratio": 1.0,
+  "success_best5": 1.0,
+  "success_best5_wilson95": [
+   0.9123754607496077,
+   1.0
+  ],
+  "success_single_run": 0.82,
+  "single_wilson95": [
+   0.7608840628376157,
+   0.8670544933746589
+  ],
+  "n_instances": 40
+ },
+ "random_baseline_median_ratio": {
+  "xy": 0.0029708019185009796,
+  "ising": -0.003125
+ },
+ "crosscheck_N5_grid72": [
+  {
+   "seed": 3200,
+   "grid72": -4.0063004707842484,
+   "multistart": -4.0063004707842484,
+   "multistart_minus_grid": 0.0
+  },
+  {
+   "seed": 3201,
+   "grid72": -6.954636761889833,
+   "multistart": -6.954636761889833,
+   "multistart_minus_grid": 0.0
+  },
+  {
+   "seed": 3202,
+   "grid72": -2.2086383361150124,
+   "multistart": -2.2086383361150124,
+   "multistart_minus_grid": 0.0
+  }
+ ],
+ "verdict": {
+  "XY_median>=0.99": true,
+  "XY_success>=0.70": true,
+  "Ising_median>=0.99": true,
+  "Ising_exact>=0.70": true,
+  "PASS": true
+ }
+}
