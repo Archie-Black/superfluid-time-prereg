@@ -1,0 +1,46 @@
+{
+ "clock_factor_general": "sqrt(1 - v**2/c**2)",
+ "det_tr_block": "-c**2",
+ "exterior_residual_vs_Schwarzschild_exact": "0",
+ "model_series_in_x": "-x**3/2 - x**2/2 - x + 1",
+ "first_order_residual_vs_weak_field": "0",
+ "residual_vs_weak_field_leading": "-x^2/2 - x^3/2 - ... (x=GM/(rc^2)); this is the GR nonlinear correction, i.e. model == GR, weak-field formula is the approximation",
+ "interior_residual_series_y": "-3*y**2*(s - 1)**2*(s + 1)**2/8",
+ "interior_poisson_check (nabla^2 v^2 should = -8 pi G rho_m, rho_m=3M/(4 pi R^3))": "0",
+ "incompressible_sink_weak_field_clock": "-Q**2/(32*pi**2*c**2*r**4) + 1",
+ "incompressible_sink_radial_law": "1 - Q^2/(32 pi^2 c^2 r^4): redshift ~ r^-4, not r^-1 -> FALSIFIED",
+ "continuity_required_density": "rho_medium \u221d r^(-3/2) (medium is compressed toward mass) OR medium is not conserved (sink absorbs it: dot M_med = 4 pi r^2 rho v)",
+ "unruh_conformal_note": "Null rays (phonon paths) are conformally invariant; static-clock redshift ratio picks up sqrt(Omega(r1)/Omega(r2)). With rho\u221dr^-3/2 and constant c_s the extra factor (r2/r1)^(3/4) is O(1), not O(GM/rc^2) -> exact GR match needs Omega=rho/c_s const (river model / Volovik: matter clocks couple to effective metric, not fluid density)",
+ "numeric": {
+  "Earth surface": {
+   "x=GM/rc^2": "6.9612746e-10",
+   "model_minus_GRexact": "0.0",
+   "model_minus_weakfield": "-2.4229672e-19",
+   "incompressible_sink_matched_at_r_vs_GR_at_2r": "0.125 (ratio of time-dilation; GR=1)"
+  },
+  "GPS orbit (r=26560 km)": {
+   "x=GM/rc^2": "1.6698148e-10",
+   "model_minus_GRexact": "0.0",
+   "model_minus_weakfield": "-1.3941407e-20",
+   "incompressible_sink_matched_at_r_vs_GR_at_2r": "0.125 (ratio of time-dilation; GR=1)"
+  },
+  "Sun surface": {
+   "x=GM/rc^2": "2.1225026e-6",
+   "model_minus_GRexact": "0.0",
+   "model_minus_weakfield": "-2.2525134e-12",
+   "incompressible_sink_matched_at_r_vs_GR_at_2r": "0.125 (ratio of time-dilation; GR=1)"
+  },
+  "Sirius B (WD)": {
+   "x=GM/rc^2": "0.00025968233",
+   "model_minus_GRexact": "0.0",
+   "model_minus_weakfield": "-3.3726216e-8",
+   "incompressible_sink_matched_at_r_vs_GR_at_2r": "0.124993 (ratio of time-dilation; GR=1)"
+  },
+  "Neutron star 1.4Msun R=12km": {
+   "x=GM/rc^2": "0.17227292",
+   "model_minus_GRexact": "0.0",
+   "model_minus_weakfield": "-0.018125845",
+   "incompressible_sink_matched_at_r_vs_GR_at_2r": "0.120012 (ratio of time-dilation; GR=1)"
+  }
+ }
+}
