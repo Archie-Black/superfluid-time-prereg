@@ -1,0 +1,285 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={A pre-registered numerical examination of a superfluid-medium picture of time},
+  pdfauthor={John DeltakingZero Robitaille (OS V01D, independent researcher)},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{A pre-registered numerical examination of a superfluid-medium
+picture of time}
+\author{John DeltakingZero Robitaille (OS V01D, independent researcher)}
+\date{Preprint --- 2026-12-06}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+A superfluid-medium picture of spacetime says: space is a frictionless
+medium, the local rate of time is set by the local flow speed of that
+medium, gravity is its inflow, and the arrow of time rides on defects
+(vortices) and the normal component rather than on the flow. We turn
+this into four small tests whose pass criteria were fixed and hashed
+before each run. (T1, derived) In river (Painlevé--Gullstrand) form, a
+clock at rest in a flow of speed v ticks at sqrt(1 -
+v\textsuperscript{2/c}2); with Bernoulli inflow v\^{}2 = -2 Phi sourced
+by Poisson's equation, the first-order redshift residual against general
+relativity is exactly zero and the exterior residual against
+Schwarzschild is zero at all orders, a known identity that here serves
+to list what the picture requires: an inflow v ∝ r\^{}(-1/2) (a plain
+incompressible sink fails, giving a r\^{}-4 law and 0.125 of the GR
+dilation at 2r) and clocks coupled only to the effective metric. (T2,
+cited) Three fingerprints of a superfluid vacuum --- a Landau critical
+velocity, quantized circulation, and Bogoliubov/roton dispersion --- are
+matched to published bounds (1 - v\_L/c \textless{} 1.8e-22; m c\^{}2
+\textgreater{} 6.1e15 GeV; circulation unconstrained); none is excluded.
+(T3, measured) In a 2D Gross--Pitaevskii flow past a moving obstacle the
+evolution is reversible to round-off, but a pre-registered echo
+criterion at T = 80 failed; a post-hoc, separately registered addendum
+to T = 400 found a Lyapunov exponent about 36x larger in the
+vortex-shedding arm and a 6.6e9 ratio of echo loss, consistent with the
+arrow of time residing in vortices rather than in the flow. (T4,
+measured) A gain-dissipative condensate network found the XY and Ising
+ground states with 100\% best-of-5 success on 40 instances each,
+qualitatively reproducing published results without any speed-up claim.
+These tests neither confirm nor refute the picture.
+\end{abstract}
+
+\subsection{1. Motivation and scope}\label{motivation-and-scope}
+
+Superfluid-vacuum and analogue-gravity ideas are well developed (Unruh
+1981; Barceló, Liberati, and Visser 2011; Volovik 2009). This note does
+not propose new field equations. It asks what a \emph{simple} version of
+one such picture implies when its consequences are checked mechanically,
+with pass criteria written down in advance. Everything is labeled
+DERIVED, MEASURED, CITED, REASONED, HYPOTHESIS or UNKNOWN. Code, raw
+per-seed outputs, hashes and the pre-registrations are in the repository
+(Section 7).
+
+\subsection{2. T1 --- clock rate from flow speed (DERIVED, checked
+symbolically and to 50
+digits)}\label{t1-clock-rate-from-flow-speed-derived-checked-symbolically-and-to-50-digits}
+
+With a medium flowing at velocity v relative to lab time and
+disturbances travelling at c relative to the medium, the cone condition
+gives the river metric \(ds^2=-c^2dt^2+(dx-v\,dt)^2\) (Unruh 1981;
+Hamilton and Lisle 2008). A clock at fixed \(x\) has
+\(d\tau=\sqrt{1-v^2/c^2}\,dt\). For a steady irrotational frictionless
+inflow starting from rest at infinity, Bernoulli gives \(v^2=-2\Phi\)
+with \(\nabla^2\Phi=4\pi G\rho_m\), hence \(v=\sqrt{2GM/r}\) outside
+mass \(M\) and Newtonian gravity as the inflow's own acceleration. Then
+\(d\tau/dt=\sqrt{1-2GM/(rc^2)}\).
+
+\emph{Result.} The residual to the weak-field GR formula \(1+\Phi/c^2\)
+is zero at first order and the exterior residual to Schwarzschild is
+identically zero; the residual to the weak-field formula (GR's own
+second-order term) is \(-2.4\times10^{-19}\) at Earth's surface,
+\(-2.3\times10^{-12}\) at the Sun, \(-1.8\times10^{-2}\) at a 1.4
+M\(_\odot\), 12 km neutron star. For a uniform-density sphere the
+interior residual to interior Schwarzschild is
+\(-\tfrac38 y^2(1-s^2)^2\), \(y=GM/Rc^2\), \(s=r/R\).
+
+\emph{What this is and is not.} That the Painlevé--Gullstrand metric is
+Schwarzschild in free-fall coordinates is known (Hamilton and Lisle
+2008); no new mathematics is claimed. The informative part is what the
+picture \emph{requires}: (i) \(v\propto r^{-1/2}\), i.e.~the medium must
+be compressed toward matter (\(\rho\propto r^{-3/2}\)) or absorbed by it
+--- the pre-registered control of an incompressible point sink
+(\(v\propto r^{-2}\)) fails; (ii) matter fields must see only the
+effective metric (conformal factor constant), a stated HYPOTHESIS; (iii)
+only the static spherical sector is tested, and frame dragging and
+gravitational waves are not derived.
+
+\subsection{3. T2 --- fingerprints (CITED,
+REASONED)}\label{t2-fingerprints-cited-reasoned}
+
+32 of 32 cited DOIs were verified against Crossref; two numbers were
+recalled from memory and are flagged in the repository. (F1) Landau
+critical velocity: from ultra-high-energy cosmic rays,
+\(1-v_L/c<1.8\times10^{-22}\) under stated assumptions. (F2) Quantized
+circulation: unconstrained at the granularity level (Gravity Probe B's
+\textasciitilde19\% precision cannot resolve it); bounds on cosmic
+vorticity and strings constrain amount, not quantization. (F3)
+Bogoliubov dispersion with LHAASO limits gives \(mc^2>6.1\times10^{15}\)
+GeV; a roton minimum must sit trans-Planckian or have
+\(v_L\ge c(1-10^{-22})\). None of the three is excluded.
+
+\subsection{4. T3 --- where the arrow lives (MEASURED, 2D
+Gross--Pitaevskii)}\label{t3-where-the-arrow-lives-measured-2d-grosspitaevskii}
+
+Setup: \(\hbar=m=1\), \(gn_0=1\), \(256^2\) periodic grid, \(L=128\xi\),
+Strang split-step \(dt=0.02\); a Gaussian obstacle (\(4\mu\), width
+\(3\xi\)) moves at \(0.20c\) (laminar) or \(0.70c\) (vortex shedding).
+Time reversal is complex conjugation with the obstacle path reversed;
+the Loschmidt echo \(F\) perturbs \(g\to g(1+\epsilon)\). The scheme is
+reversible to round-off: \(F=1-O(10^{-15})\) at \(\epsilon=0\) in both
+arms.
+
+\emph{Pre-registered T3 (T = 80, 8 seeds/arm): primary FAIL.} The
+turbulent echo was still \(1-9.7\times10^{-12}\) (criterion
+\(F\le0.5\)). The other criteria passed: coarse-grained spectral entropy
+change \(-0.0431\) (laminar) vs \(+0.6105\) nats (turbulent), vortex
+counts 0 vs 16. With a damped GPE (\(\gamma=0.01\), normal component)
+echo \(F\) is \(0.9602\) vs \(0.7535\).
+
+\emph{Addendum T3b (registered after the T3 result and before its runs;
+4 seeds/arm, T up to 400).} Twin-trajectory divergence gives a Lyapunov
+exponent \(0.0507\) (turbulent) vs \(0.0014\) (laminar), about 36x; at
+\(T=400\) the turbulent echo has decayed to \(F=0.246\) while the
+laminar echo is \(1-1.1\times10^{-10}\), a ratio of echo loss
+\(6.6\times10^{9}\). This is a post-hoc follow-up: the pre-registered T3
+failure stands as recorded. A fresh seed (3300) reproduces the T = 80
+numbers, including the pre-registered P2 failure (Section 7). The
+original T3b summary script was not retained; the shipped analysis
+script is a faithful rewrite from the raw runs and reproduces the T3b
+values above to the last digit.
+
+\emph{Reading (REASONED).} The flow equation carries no arrow;
+irreversibility in practice appears once vortices and chaos develop, or
+when a normal component is added.
+
+\subsection{5. T4 --- analog condensate solver (MEASURED,
+CITED)}\label{t4-analog-condensate-solver-measured-cited}
+
+A network of gain-dissipative condensates (Berloff et al. 2017; Kalinin
+and Berloff 2018) solved XY (N = 8, 40 instances) and Ising (N = 14, 40
+instances, exact brute-force reference) with 100\% best-of-5 success;
+single-shot 99.5\% (XY) and 82\% (Ising). No speed-up claim: at these
+sizes a classical multistart is trivial.
+
+\subsection{6. Limitations}\label{limitations}
+
+Static spherical sector only; inflow law imposed, not derived from
+superfluid hydrodynamics; clocks assumed to couple to the effective
+metric; T3 is 2D with near-replicate seeds; T3b is post-hoc; T4 is
+small; whether any real superfluid yields the required \(r^{-1/2}\)
+absorbing inflow is UNKNOWN. These results neither confirm nor refute
+the picture.
+
+\subsection{7. Availability}\label{availability}
+
+Repository \url{https://github.com/Archie-Black/superfluid-time-prereg}; archival DOI pending;
+pre-registration hashes: PREREG.md \texttt{2306d5d5…6b604d},
+PREREG\_T3b.md \texttt{0915296c…8408bd}. License: CC BY 4.0.
+
+\subsection{Disclosure}\label{disclosure}
+
+Analysis code and text were prepared with AI coding/writing assistance
+under the author's direction; the author is responsible. (Check the
+target archive's current policy before submitting.)
+
+\subsection{References}\label{references}
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-barcelo2011}
+Barceló, Carlos, Stefano Liberati, and Matt Visser. 2011. {``Analogue
+Gravity.''} \emph{Living Rev. Relativ.} 14: 3.
+\url{https://doi.org/10.12942/lrr-2011-3}.
+
+\bibitem[\citeproctext]{ref-berloff2017}
+Berloff, Natalia G. et al. 2017. {``Realizing the Classical XY
+Hamiltonian in Polariton Simulators.''} \emph{Nat. Mater.} 16: 1120.
+\url{https://doi.org/10.1038/nmat4971}.
+
+\bibitem[\citeproctext]{ref-hamilton2008}
+Hamilton, Andrew J. S., and Jason P. Lisle. 2008. {``The River Model of
+Black Holes.''} \emph{Am. J. Phys.} 76: 519.
+\url{https://doi.org/10.1119/1.2830526}.
+
+\bibitem[\citeproctext]{ref-kalinin2018}
+Kalinin, Kirill P., and Natalia G. Berloff. 2018. {``Global Optimization
+of Spin Hamiltonians with Gain-Dissipative Systems.''} \emph{Sci. Rep.}
+8: 17791. \url{https://doi.org/10.1038/s41598-018-35416-1}.
+
+\bibitem[\citeproctext]{ref-unruh1981}
+Unruh, W. G. 1981. {``Experimental Black-Hole Evaporation?''}
+\emph{Phys. Rev. Lett.} 46: 1351.
+\url{https://doi.org/10.1103/PhysRevLett.46.1351}.
+
+\bibitem[\citeproctext]{ref-volovik2003}
+Volovik, G. E. 2009. \emph{The Universe in a Helium Droplet}. Oxford
+University Press.
+\url{https://doi.org/10.1093/acprof:oso/9780199564842.001.0001}.
+
+\end{CSLReferences}
+
+\end{document}
