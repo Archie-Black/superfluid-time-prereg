@@ -1,0 +1,12 @@
+{
+ "bogoliubov_quadratic_scale_bound_GeV": 6104450000000000.0,
+ "bogoliubov_quadratic_scale_bound_GeV_from_GRB221009A_subluminal_n/a": "GRB bound applies to subluminal; Bogoliubov is superluminal -> LHAASO 2022 governs",
+ "UHECR_gamma": 53289451246.546844,
+ "1-vL/c_upper_bound": 1.760708691968e-22,
+ "vortex spacing [Planck-mass medium] [Earth frame-dragging (GP-B 39.2 mas/yr)] m": 1.5898704899531874e-06,
+ "vortex spacing [Planck-mass medium] [Earth rotation 7.29e-5 rad/s] m": 1.4448205959042474e-11,
+ "vortex spacing [GUT 1e16 GeV] [Earth frame-dragging (GP-B 39.2 mas/yr)] m": 5.555204355065193e-05,
+ "vortex spacing [GUT 1e16 GeV] [Earth rotation 7.29e-5 rad/s] m": 5.048382064687224e-10,
+ "vortex spacing [electron-mass] [Earth frame-dragging (GP-B 39.2 mas/yr)] m": 245753.2004304921,
+ "vortex spacing [electron-mass] [Earth rotation 7.29e-5 rad/s] m": 2.233322070792158
+}
