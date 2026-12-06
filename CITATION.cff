@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Superfluid-medium picture of time: pre-registered numerical checks"
+version: 0.1.0
+date-released: "2026-12-06"
+license: CC-BY-4.0
+authors:
+  - family-names: Robitaille
+    given-names: John DeltakingZero
+    affiliation: "OS V01D (independent researcher)"
+repository-code: "https://github.com/Archie-Black/superfluid-time-prereg"
+keywords: [superfluid vacuum, analogue gravity, Gross-Pitaevskii, pre-registration, reproducibility]
