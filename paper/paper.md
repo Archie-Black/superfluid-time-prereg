@@ -35,7 +35,7 @@ A network of gain-dissipative condensates [@berloff2017; @kalinin2018] solved XY
 Static spherical sector only; inflow law imposed, not derived from superfluid hydrodynamics; clocks assumed to couple to the effective metric; T3 is 2D with near-replicate seeds; T3b is post-hoc; T4 is small; whether any real superfluid yields the required $r^{-1/2}$ absorbing inflow is UNKNOWN. These results neither confirm nor refute the picture.
 
 ## 7. Availability
-Repository <https://github.com/Archie-Black/superfluid-time-prereg>; archival DOI pending; pre-registration hashes: PREREG.md `2306d5d5…6b604d`, PREREG_T3b.md `0915296c…8408bd`. License: CC BY 4.0.
+Repository <https://github.com/Archie-Black/superfluid-time-prereg>; archival DOI pending; pre-registration hashes: PREREG.md `2306d5d5…6b604d`, PREREG_T3b.md `0915296c…8408bd`. License: Apache-2.0.
 
 ## Disclosure
 Analysis code and text were prepared with AI coding/writing assistance under the author's direction; the author is responsible. (Check the target archive's current policy before submitting.)

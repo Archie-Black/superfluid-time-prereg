@@ -1,7 +1,6 @@
 superfluid-time-prereg
 Copyright (c) 2026 John DeltakingZero Robitaille
 
-Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0; see LICENSE,
-https://creativecommons.org/licenses/by/4.0/).
+Licensed under the Apache License, Version 2.0 (see LICENSE).
 Third-party: numpy, scipy, sympy, mpmath (BSD-3-Clause). Cited works are listed in citations/dois.txt.
 Names and marks ("Hector", "OS V01D", "Dark Horse") are NOT licensed by this file.

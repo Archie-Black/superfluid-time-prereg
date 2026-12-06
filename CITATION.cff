@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "Superfluid-medium picture of time: pre-registered numerical checks"
 version: 0.1.0
 date-released: "2026-12-06"
-license: CC-BY-4.0
+license: Apache-2.0
 authors:
   - family-names: Robitaille
     given-names: John DeltakingZero

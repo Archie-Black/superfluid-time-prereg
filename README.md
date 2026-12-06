@@ -46,4 +46,4 @@ A fresh-seed (3300, not used in any original run) T3 confirmation is in `confirm
 Pre-registration hashes: PREREG.md `2306d5d558dde5ca67e13eabe7ed904b3199b5f1502fb6126ceba673fa6b604d`; PREREG_T3b.md — see `prereg/PREREG_T3b.sha256`.
 
 ## License
-Creative Commons Attribution 4.0 International (CC BY 4.0), Copyright (c) 2026 John DeltakingZero Robitaille. See `LICENSE`, `NOTICE`.
+Apache-2.0, Copyright (c) 2026 John DeltakingZero Robitaille. See `LICENSE`, `NOTICE`.
