@@ -1,0 +1,5 @@
+# BECO-98 PRE-REGISTRATION ADDENDUM T3b (registered AFTER T3 result, BEFORE T3b runs)
+Context: T3 primary FAILED on P2 (turbulent echo F(eps=1e-6, T=80) = 0.99999999999, not <= 0.5). 1-F scaled as eps^2 in both arms (perturbative regime), turbulent/laminar 1-F ratio ~2. T3 verdict stands as FAIL; this addendum tests whether the arrow appears at longer horizons (chaos onset), it does not replace T3.
+Setup: identical to T3 (same code/params) except T horizons {100,200,300,400}; seeds 3010-3013 per arm; arms v=0.20 and v=0.70.
+Measures: (i) echo F(eps=1e-6) at each horizon; (ii) twin-trajectory divergence: forward from psi0 and psi0 + 1e-8 white noise, D(t)=||psi_a-psi_b||/||psi_a||, sampled every 5 time units; Lyapunov lambda = slope of ln D over t in [100,400] (least squares).
+PASS (all): (a) lambda_turb 95% bootstrap CI lower bound > 0 AND (lambda_turb >= 10*lambda_lam OR lambda_lam CI contains 0 or is <= 0); (b) (1-F_turb)/(1-F_lam) at T=400 >= 100; (c) REPORT-ONLY: whether mean F_turb <= 0.5 at any horizon <= 400 (original P2).
