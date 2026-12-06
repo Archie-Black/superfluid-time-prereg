@@ -1,0 +1,23 @@
+{
+  "title": "Superfluid-medium picture of time: pre-registered numerical checks (code, raw data, hashes)",
+  "upload_type": "software",
+  "description": "Reproducible code, raw per-seed outputs, SHA-256 hashes and hashed pre-registrations for four tests of a simple superfluid-medium picture of time: river-metric clock rate and redshift (symbolic + 50-digit numeric), published fingerprint bounds (Crossref-verified citations), a 2D Gross-Pitaevskii reversibility/arrow-of-time study (including a pre-registered failure and a post-hoc addendum), and an analog condensate XY/Ising solver. The tests neither confirm nor refute the picture.",
+  "creators": [
+    {
+      "name": "Robitaille, John DeltakingZero",
+      "affiliation": "OS V01D (independent researcher)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "superfluid vacuum",
+    "analogue gravity",
+    "Gross-Pitaevskii",
+    "pre-registration",
+    "reproducibility",
+    "Loschmidt echo"
+  ],
+  "version": "0.1.0",
+  "language": "eng"
+}

@@ -1,0 +1,516 @@
+{
+ "verified_at": "2026-12-06 ET",
+ "method": "Crossref REST API metadata fetch per DOI (title/authors/year/volume/page returned); doi.org resolves 302",
+ "entries": {
+  "unruh1981": {
+   "doi": "10.1103/PhysRevLett.46.1351",
+   "verified": true,
+   "title": "Experimental Black-Hole Evaporation?",
+   "container": "Physical Review Letters",
+   "year": 1981,
+   "authors": [
+    "Unruh"
+   ],
+   "volume": "46",
+   "page": "1351-1353",
+   "source": "api.crossref.org",
+   "used_for": "T1 acoustic metric"
+  },
+  "hamilton_lisle2008": {
+   "doi": "10.1119/1.2830526",
+   "verified": true,
+   "title": "The river model of black holes",
+   "container": "American Journal of Physics",
+   "year": 2008,
+   "authors": [
+    "Hamilton",
+    "Lisle"
+   ],
+   "volume": "76",
+   "page": "519-532",
+   "source": "api.crossref.org",
+   "used_for": "T1 river model = Schwarzschild in PG coords"
+  },
+  "barcelo_liberati_visser2011": {
+   "doi": "10.12942/lrr-2011-3",
+   "verified": true,
+   "title": "Analogue Gravity",
+   "container": "Living Reviews in Relativity",
+   "year": 2011,
+   "authors": [
+    "Barceló",
+    "Liberati",
+    "Visser"
+   ],
+   "volume": "14",
+   "page": "3",
+   "source": "api.crossref.org",
+   "used_for": "T1/T2 analogue gravity review"
+  },
+  "volovik2003": {
+   "doi": "10.1093/acprof:oso/9780199564842.001.0001",
+   "verified": true,
+   "title": "The Universe in a Helium Droplet",
+   "container": "",
+   "year": 2009,
+   "authors": [
+    "Volovik"
+   ],
+   "volume": null,
+   "page": null,
+   "source": "api.crossref.org",
+   "used_for": "T1/T2 superfluid vacuum program"
+  },
+  "pound_rebka1960": {
+   "doi": "10.1103/PhysRevLett.4.337",
+   "verified": true,
+   "title": "Apparent Weight of Photons",
+   "container": "Physical Review Letters",
+   "year": 1960,
+   "authors": [
+    "Pound",
+    "Rebka"
+   ],
+   "volume": "4",
+   "page": "337-341",
+   "source": "api.crossref.org",
+   "used_for": "T1 redshift measured"
+  },
+  "vessot1980": {
+   "doi": "10.1103/PhysRevLett.45.2081",
+   "verified": true,
+   "title": "Test of Relativistic Gravitation with a Space-Borne Hydrogen Maser",
+   "container": "Physical Review Letters",
+   "year": 1980,
+   "authors": [
+    "Vessot",
+    "Levine",
+    "Mattison",
+    "Blomberg"
+   ],
+   "volume": "45",
+   "page": "2081-2084",
+   "source": "api.crossref.org",
+   "used_for": "T1 GP-A redshift 1.4e-4"
+  },
+  "delva2018": {
+   "doi": "10.1103/PhysRevLett.121.231101",
+   "verified": true,
+   "title": "Gravitational Redshift Test Using Eccentric <i>Galileo</i> Satellites",
+   "container": "Physical Review Letters",
+   "year": 2018,
+   "authors": [
+    "Delva",
+    "Puchades",
+    "Schönemann",
+    "Dilssner"
+   ],
+   "volume": "121",
+   "page": "231101",
+   "source": "api.crossref.org",
+   "used_for": "T1 Galileo redshift bound"
+  },
+  "herrmann2018": {
+   "doi": "10.1103/PhysRevLett.121.231102",
+   "verified": true,
+   "title": "Test of the Gravitational Redshift with<i>Galileo</i>Satellites in an Eccentric Orbit",
+   "container": "Physical Review Letters",
+   "year": 2018,
+   "authors": [
+    "Herrmann",
+    "Finke",
+    "Lülf",
+    "Kichakova"
+   ],
+   "volume": "121",
+   "page": "231102",
+   "source": "api.crossref.org",
+   "used_for": "T1 Galileo redshift bound"
+  },
+  "abdo2009": {
+   "doi": "10.1038/nature08574",
+   "verified": true,
+   "title": "A limit on the variation of the speed of light arising from quantum gravity effects",
+   "container": "Nature",
+   "year": 2009,
+   "authors": [
+    "Abdo",
+    "Ackermann",
+    "Ajello",
+    "Asano"
+   ],
+   "volume": "462",
+   "page": "331-334",
+   "source": "api.crossref.org",
+   "used_for": "T2 LIV linear subluminal bound"
+  },
+  "lhaaso2022": {
+   "doi": "10.1103/PhysRevLett.128.051102",
+   "verified": true,
+   "title": "Exploring Lorentz Invariance Violation from Ultrahigh-Energy <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mi>γ</mml:mi></mml:math> Rays Observed by LHAASO",
+   "container": "Physical Review Letters",
+   "year": 2022,
+   "authors": [
+    "Cao",
+    "Aharonian",
+    "An",
+    "Axikegu"
+   ],
+   "volume": "128",
+   "page": "051102",
+   "source": "api.crossref.org",
+   "used_for": "T2 superluminal LIV bound"
+  },
+  "lhaaso2024": {
+   "doi": "10.1103/PhysRevLett.133.071501",
+   "verified": true,
+   "title": "Stringent Tests of Lorentz Invariance Violation from LHAASO Observations of GRB 221009A",
+   "container": "Physical Review Letters",
+   "year": 2024,
+   "authors": [
+    "Cao",
+    "Aharonian",
+    "Axikegu",
+    "Bai"
+   ],
+   "volume": "133",
+   "page": "071501",
+   "source": "api.crossref.org",
+   "used_for": "T2 GRB221009A LIV bound"
+  },
+  "mattingly2005": {
+   "doi": "10.12942/lrr-2005-5",
+   "verified": true,
+   "title": "Modern Tests of Lorentz Invariance",
+   "container": "Living Reviews in Relativity",
+   "year": 2005,
+   "authors": [
+    "Mattingly"
+   ],
+   "volume": "8",
+   "page": "5",
+   "source": "api.crossref.org",
+   "used_for": "T2 LIV review"
+  },
+  "saadeh2016": {
+   "doi": "10.1103/PhysRevLett.117.131302",
+   "verified": true,
+   "title": "How Isotropic is the Universe?",
+   "container": "Physical Review Letters",
+   "year": 2016,
+   "authors": [
+    "Saadeh",
+    "Feeney",
+    "Pontzen",
+    "Peiris"
+   ],
+   "volume": "117",
+   "page": "131302",
+   "source": "api.crossref.org",
+   "used_for": "T2 global vorticity bound"
+  },
+  "berloff2017": {
+   "doi": "10.1038/nmat4971",
+   "verified": true,
+   "title": "Realizing the classical XY Hamiltonian in polariton simulators",
+   "container": "Nature Materials",
+   "year": 2017,
+   "authors": [
+    "Berloff",
+    "Silva",
+    "Kalinin",
+    "Askitopoulos"
+   ],
+   "volume": "16",
+   "page": "1120-1126",
+   "source": "api.crossref.org",
+   "used_for": "T4 polariton XY simulator"
+  },
+  "kalinin_berloff2018": {
+   "doi": "10.1038/s41598-018-35416-1",
+   "verified": true,
+   "title": "Global optimization of spin Hamiltonians with gain-dissipative systems",
+   "container": "Scientific Reports",
+   "year": 2018,
+   "authors": [
+    "Kalinin",
+    "Berloff"
+   ],
+   "volume": "8",
+   "page": "17791",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T4 gain-dissipative algorithm"
+  },
+  "frisch_pomeau_rica1992": {
+   "doi": "10.1103/PhysRevLett.69.1644",
+   "verified": true,
+   "title": "Transition to dissipation in a model of superflow",
+   "container": "Physical Review Letters",
+   "year": 1992,
+   "authors": [
+    "Frisch",
+    "Pomeau",
+    "Rica"
+   ],
+   "volume": "69",
+   "page": "1644-1647",
+   "source": "api.crossref.org",
+   "used_for": "T2/T3 critical velocity vortex nucleation"
+  },
+  "jalabert_pastawski2001": {
+   "doi": "10.1103/PhysRevLett.86.2490",
+   "verified": true,
+   "title": "Environment-Independent Decoherence Rate in Classically Chaotic Systems",
+   "container": "Physical Review Letters",
+   "year": 2001,
+   "authors": [
+    "Jalabert",
+    "Pastawski"
+   ],
+   "volume": "86",
+   "page": "2490-2493",
+   "source": "api.crossref.org",
+   "used_for": "T3 Loschmidt echo"
+  },
+  "steinhauer2016": {
+   "doi": "10.1038/nphys3863",
+   "verified": true,
+   "title": "Observation of quantum Hawking radiation and its entanglement in an analogue black hole",
+   "container": "Nature Physics",
+   "year": 2016,
+   "authors": [
+    "Steinhauer"
+   ],
+   "volume": "12",
+   "page": "959-965",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T2 analogue Hawking BEC"
+  },
+  "henshaw_woods1961": {
+   "doi": "10.1103/PhysRev.121.1266",
+   "verified": true,
+   "title": "Modes of Atomic Motions in Liquid Helium by Inelastic Scattering of Neutrons",
+   "container": "Physical Review",
+   "year": 1961,
+   "authors": [
+    "Henshaw",
+    "Woods"
+   ],
+   "volume": "121",
+   "page": "1266-1274",
+   "source": "api.crossref.org",
+   "used_for": "T2 roton dispersion measured"
+  },
+  "onsager1949": {
+   "doi": "10.1007/BF02780991",
+   "verified": true,
+   "title": "Statistical hydrodynamics",
+   "container": "Il Nuovo Cimento",
+   "year": 1949,
+   "authors": [
+    "Onsager"
+   ],
+   "volume": "6",
+   "page": "279-287",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T2 quantized circulation"
+  },
+  "vinen1961": {
+   "doi": "10.1098/rspa.1961.0029",
+   "verified": true,
+   "title": "The detection of single quanta of circulation in liquid helium II",
+   "container": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+   "year": 1961,
+   "authors": [
+    "Vinen"
+   ],
+   "volume": "260",
+   "page": "218-236",
+   "source": "api.crossref.org",
+   "used_for": "T2 single quantum of circulation measured"
+  },
+  "jacobson1995": {
+   "doi": "10.1103/PhysRevLett.75.1260",
+   "verified": true,
+   "title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+   "container": "Physical Review Letters",
+   "year": 1995,
+   "authors": [
+    "Jacobson"
+   ],
+   "volume": "75",
+   "page": "1260-1263",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T1 emergent gravity context"
+  },
+  "liberati_maccione2009": {
+   "doi": "10.1146/annurev.nucl.010909.083640",
+   "verified": true,
+   "title": "Lorentz Violation: Motivation and New Constraints",
+   "container": "Annual Review of Nuclear and Particle Science",
+   "year": 2009,
+   "authors": [
+    "Liberati",
+    "Maccione"
+   ],
+   "volume": "59",
+   "page": "245-267",
+   "source": "api.crossref.org",
+   "used_for": "T2 LIV constraints review"
+  },
+  "jacobson_liberati_mattingly2003": {
+   "doi": "10.1038/nature01882",
+   "verified": true,
+   "title": "A strong astrophysical constraint on the violation of special relativity by quantum gravity",
+   "container": "Nature",
+   "year": 2003,
+   "authors": [
+    "Jacobson",
+    "Liberati",
+    "Mattingly"
+   ],
+   "volume": "424",
+   "page": "1019-1021",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T2 Crab synchrotron LIV bound"
+  },
+  "munoz2019": {
+   "doi": "10.1038/s41586-019-1241-0",
+   "verified": true,
+   "title": "Observation of thermal Hawking radiation and its temperature in an analogue black hole",
+   "container": "Nature",
+   "year": 2019,
+   "authors": [
+    "Muñoz de Nova",
+    "Golubkov",
+    "Kolobov",
+    "Steinhauer"
+   ],
+   "volume": "569",
+   "page": "688-691",
+   "source": "api.crossref.org",
+   "used_for": "T2 thermal Hawking BEC"
+  },
+  "planck2014_strings": {
+   "doi": "10.1051/0004-6361/201321621",
+   "verified": true,
+   "title": "<i>Planck</i>2013 results. XXV. Searches for cosmic strings and other topological defects",
+   "container": "Astronomy &amp; Astrophysics",
+   "year": 2014,
+   "authors": [
+    null,
+    "Ade",
+    "Aghanim",
+    "Armitage-Caplan"
+   ],
+   "volume": "571",
+   "page": "A25",
+   "source": "api.crossref.org (retry)",
+   "used_for": "T2 cosmic-string (line defect) bound"
+  },
+  "liberati_visser_weinfurtner2006": {
+   "doi": "10.1088/0264-9381/23/9/023",
+   "verified": true,
+   "title": "Analogue quantum gravity phenomenology from a two-component Bose–Einstein condensate",
+   "container": "Classical and Quantum Gravity",
+   "year": 2006,
+   "authors": [
+    "Liberati",
+    "Visser",
+    "Weinfurtner"
+   ],
+   "volume": "23",
+   "page": "3129-3154",
+   "source": "api.crossref.org",
+   "used_for": "T2 BEC emergent LIV phenomenology"
+  },
+  "verlinde2011": {
+   "doi": "10.1007/JHEP04(2011)029",
+   "verified": true,
+   "title": "On the origin of gravity and the laws of Newton",
+   "container": "Journal of High Energy Physics",
+   "year": 2011,
+   "authors": [
+    "Verlinde"
+   ],
+   "volume": "2011",
+   "page": "29",
+   "source": "api.crossref.org",
+   "used_for": "context emergent gravity"
+  },
+  "susskind1995": {
+   "doi": "10.1063/1.531249",
+   "verified": true,
+   "title": "The world as a hologram",
+   "container": "Journal of Mathematical Physics",
+   "year": 1995,
+   "authors": [
+    "Susskind"
+   ],
+   "volume": "36",
+   "page": "6377-6396",
+   "source": "api.crossref.org (retry)",
+   "used_for": "context holography"
+  },
+  "maldacena1999": {
+   "doi": "10.1023/A:1026654312961",
+   "verified": true,
+   "title": "The Large-N Limit of Superconformal Field Theories and Supergravity",
+   "container": "International Journal of Theoretical Physics",
+   "year": 1999,
+   "authors": [
+    "Maldacena"
+   ],
+   "volume": "38",
+   "page": "1113-1133",
+   "source": "api.crossref.org",
+   "used_for": "context AdS/CFT"
+  },
+  "everitt2011": {
+   "doi": "10.1103/PhysRevLett.106.221101",
+   "verified": true,
+   "title": "Gravity Probe B: Final Results of a Space Experiment to Test General Relativity",
+   "container": "Physical Review Letters",
+   "year": 2011,
+   "authors": [
+    "Everitt",
+    "DeBra",
+    "Parkinson"
+   ],
+   "volume": "106",
+   "page": "221101",
+   "source": "api.crossref.org + arXiv:1105.3456 abstract",
+   "used_for": "T2 frame dragging -37.2±7.2 mas/yr (GR -39.2)"
+  },
+  "auger2020": {
+   "doi": "10.1103/PhysRevLett.125.121106",
+   "verified": true,
+   "title": "Features of the Energy Spectrum of Cosmic Rays above 2.5×10^18 eV Using the Pierre Auger Observatory",
+   "container": "Physical Review Letters",
+   "year": 2020,
+   "authors": [
+    "Aab",
+    "Abreu",
+    "Aglietta"
+   ],
+   "volume": "125",
+   "page": "121106",
+   "source": "api.crossref.org + arXiv:2008.06488 abstract",
+   "used_for": "T2 UHECR beyond 5e19 eV observed (Landau-velocity bound)"
+  }
+ },
+ "unverified_numbers_note": "Only the two entries marked CITED-recall above were not checked against fetched abstract text.",
+ "abstract_verified_numbers": {
+  "delva2018": "(+0.19±2.48)e-5 fractional redshift deviation (arXiv:1812.03711)",
+  "herrmann2018": "uncertainty >4x better than GP-A (arXiv:1812.09161)",
+  "lhaaso2022": "E_LV1 > ~1e5 M_pl, E_LV2 > 1e-3 M_pl superluminal (arXiv:2106.12350)",
+  "lhaaso2024": "E_QG1 > 10 E_Pl, E_QG2 > 6e-8 E_Pl (95%) (arXiv:2402.06009)",
+  "saadeh2016": "(sigma_V/H)_0 < 4.7e-11 (95%) vorticity mode (arXiv:1605.07178)",
+  "planck2014_strings": "G mu/c^2 < 1.5e-7 NG strings (95%) (arXiv:1303.5085)",
+  "jacobson_liberati_mattingly2003": "Crab 100 MeV synchrotron rules out max-electron-speed<c LIV, factor 4e7 improvement (astro-ph/0212190)",
+  "everitt2011": "frame-dragging -37.2±7.2 mas/yr vs GR -39.2",
+  "auger2020": "spectrum measured beyond 5e19 eV",
+  "abdo2009": "31 GeV photon from GRB090510 sets LIV limit (abstract truncated in fetch; E_QG1>1.2 E_Pl as recalled from paper — CITED-recall)",
+  "vessot1980": "GP-A agreement ~7e-5 (1 sigma; often quoted 1.4e-4) — CITED-recall"
+ }
+}
